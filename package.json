@@ -1,25 +1,30 @@
 {
-  "name": "pump-fun-clone",
+  "name": "yolo-pump",
   "version": "1.0.0",
-  "description": "Pump.fun-style memecoin launchpad",
+  "type": "module",
+  "description": "Memecoin launchpad with bonding curve pricing, automated Uniswap V2 graduation, and real-time trading",
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
     "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
     "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
-    "node": "hardhat node"
+    "node": "hardhat node",
+    "prepare": "husky"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@commitlint/cli": "^21.0.2",
+    "@commitlint/config-conventional": "^21.0.2",
     "@nomicfoundation/hardhat-toolbox": "^6.1.2",
-    "hardhat": "^2.28.6",
-    "typescript": "^5.8.0",
-    "ts-node": "^10.9.0",
-    "@types/node": "^22.0.0",
+    "@types/chai": "^5.0.0",
     "@types/mocha": "^10.0.0",
-    "@types/chai": "^5.0.0"
+    "@types/node": "^22.0.0",
+    "hardhat": "^2.28.6",
+    "husky": "^9.1.7",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.8.0"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.6.1",
